@@ -1,16 +1,5 @@
-# Natural NPCs skin folder
+# Natural NPCs skins
 
-Put your Minecraft player skin PNG files in:
+The 30 bundled original presets are in `src/main/resources/assets/naturalnpcs/textures/entity/skins/`.
 
-`<your Minecraft instance>/config/naturalnpcs/skins/`
-
-The mod creates this folder automatically the first time the client starts.
-
-- Add 10–30 skin PNG files (or as many as you like).
-- Use standard Minecraft **64×64** player skins.
-- Give each file a unique name, for example `skin_01.png`, `skin_02.png`, etc.
-- NPCs receive a random skin when spawned with the NPC Stick.
-- An NPC keeps its assigned skin when the world is saved and reloaded.
-- If the folder is empty, NPCs use the default Steve skin.
-
-The skin list is sorted by filename. In multiplayer, put the same skin files in the client and server instance folders so every player sees the same appearance.
+To customize a preset, replace `skin1.png` through `skin30.png` with standard 64×64 classic-arm Minecraft skin PNGs and rebuild the mod. You can download a skin from Skindex and use the PNG if you have permission to distribute it. Keep filenames unchanged. NPCs choose a random preset when spawned and retain it in saved worlds.
